@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>India Internship Command Center 2025–26</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,300&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="hero">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-eyebrow">
+        <span class="flag">🇮🇳</span>
+        <span>2025–26 Edition &nbsp;·&nbsp; Updated March 2026</span>
+      </div>
+      <h1 class="hero-title">India Internship<br/><em>Command Center</em></h1>
+      <p class="hero-desc">The complete guide to 140+ government, PSU, academic &amp; international internships — with stipends, deadlines, skills, and step-by-step application guides.</p>
+      <div class="hero-chips">
+        <span class="hchip hchip--orange">🎯 Tier 2/3 Friendly</span>
+        <span class="hchip hchip--green">₹45K/mo max stipend</span>
+        <span class="hchip hchip--blue">42 programs listed</span>
+        <span class="hchip">50+ open now</span>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="hstat">
+        <div class="hstat-num" data-target="140">0</div><div class="hstat-plus">+</div>
+        <div class="hstat-label">Total Programs</div>
+      </div>
+      <div class="hstat hstat--accent">
+        <div class="hstat-num" data-target="85">0</div><div class="hstat-plus">+</div>
+        <div class="hstat-label">Paid</div>
+      </div>
+      <div class="hstat">
+        <div class="hstat-num" data-target="50">0</div><div class="hstat-plus">+</div>
+        <div class="hstat-label">Open Now</div>
+      </div>
+      <div class="hstat hstat--accent">
+        <div class="hstat-num" data-target="25">0</div><div class="hstat-plus">+</div>
+        <div class="hstat-label">Sectors</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- APP SHELL -->
+<div class="app-shell">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-inner">
+
+      <div class="sb-block">
+        <div class="sb-search">
+          <svg width="14" height="14" viewBox="0 0 15 15" fill="none"><circle cx="6.5" cy="6.5" r="5" stroke="currentColor" stroke-width="1.5"/><path d="M10.5 10.5L13.5 13.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <input type="text" id="searchInput" placeholder="Search org, program, sector…" autocomplete="off"/>
+          <button class="sb-clear" id="clearSearch" title="Clear">✕</button>
+        </div>
+      </div>
+
+      <div class="sb-block">
+        <div class="sb-label">Category</div>
+        <div class="pill-group" id="catPills">
+          <button class="pill pill--active" data-cat="">All</button>
+          <button class="pill" data-cat="Government">🏛 Govt</button>
+          <button class="pill" data-cat="PSU">🏭 PSU</button>
+          <button class="pill" data-cat="Academic">🔬 Academic</button>
+          <button class="pill" data-cat="Special Schemes">⭐ Special</button>
+          <button class="pill" data-cat="International">🌍 Intl</button>
+        </div>
+      </div>
+
+      <div class="sb-block">
+        <div class="sb-label">Stipend Range</div>
+        <div class="pill-group" id="stipendPills">
+          <button class="pill pill--active" data-stipend="">Any</button>
+          <button class="pill" data-stipend="unpaid">Unpaid</button>
+          <button class="pill" data-stipend="0-5000">≤ ₹5K</button>
+          <button class="pill" data-stipend="5000-10000">₹5–10K</button>
+          <button class="pill" data-stipend="10000-25000">₹10–25K</button>
+          <button class="pill" data-stipend="25000+">₹25K+</button>
+        </div>
+      </div>
+
+      <div class="sb-block">
+        <div class="sb-label">Difficulty</div>
+        <div class="pill-group" id="diffPills">
+          <button class="pill pill--active" data-diff="">All</button>
+          <button class="pill pill--easy" data-diff="Easy">🟢 Easy</button>
+          <button class="pill pill--medium" data-diff="Medium">🟡 Medium</button>
+          <button class="pill pill--hard" data-diff="Hard">🔴 Hard</button>
+        </div>
+      </div>
+
+      <div class="sb-block">
+        <div class="sb-label">Status</div>
+        <div class="pill-group" id="statusPills">
+          <button class="pill pill--active" data-status="">All</button>
+          <button class="pill pill--open" data-status="Open">● Open</button>
+          <button class="pill pill--rolling" data-status="Rolling">◑ Rolling</button>
+          <button class="pill pill--closed" data-status="Closed">○ Closed</button>
+        </div>
+      </div>
+
+      <div class="sb-block">
+        <div class="sb-label">Location</div>
+        <select id="filterLocation" class="sb-select">
+          <option value="">Anywhere</option>
+          <option value="Remote">Remote</option>
+          <option value="Delhi">Delhi</option>
+          <option value="Mumbai">Mumbai</option>
+          <option value="Pan India">Pan India</option>
+          <option value="International">International</option>
+        </select>
+      </div>
+
+      <div class="sb-block">
+        <label class="toggle-wrap" id="tier2Toggle">
+          <div class="toggle-track" id="toggleTrack">
+            <div class="toggle-thumb"></div>
+          </div>
+          <div class="toggle-text">
+            <div class="toggle-title">Tier 2/3 Friendly Only</div>
+            <div class="toggle-sub">Hide IIT/IIM-exclusive programs</div>
+          </div>
+        </label>
+      </div>
+
+      <div class="sb-block">
+        <div class="sb-label">Sort By</div>
+        <select id="sortSelect" class="sb-select">
+          <option value="default">Default order</option>
+          <option value="stipend_desc">Stipend: High → Low</option>
+          <option value="stipend_asc">Stipend: Low → High</option>
+          <option value="org_asc">Organization A → Z</option>
+          <option value="diff_asc">Difficulty: Easy first</option>
+          <option value="diff_desc">Difficulty: Hard first</option>
+        </select>
+      </div>
+
+      <div class="sb-block sb-actions">
+        <button class="sb-btn sb-btn--ghost" id="clearFiltersBtn">✕ Clear all</button>
+        <button class="sb-btn sb-btn--solid" id="exportCSV">⬇ Export CSV</button>
+      </div>
+
+    </div>
+  </aside>
+
+  <!-- CONTENT -->
+  <main class="content" id="content">
+
+    <div class="content-topbar">
+      <div class="results-info">
+        <span class="results-num" id="resultsCount">Loading…</span>
+        <div class="active-filter-badges" id="activeFilterBadges"></div>
+      </div>
+      <div class="view-toggle">
+        <button class="vbtn vbtn--active" id="viewCards" title="Card view">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><rect x="1" y="1" width="6" height="6" rx="1.5" fill="currentColor"/><rect x="9" y="1" width="6" height="6" rx="1.5" fill="currentColor"/><rect x="1" y="9" width="6" height="6" rx="1.5" fill="currentColor"/><rect x="9" y="9" width="6" height="6" rx="1.5" fill="currentColor"/></svg>
+          Cards
+        </button>
+        <button class="vbtn" id="viewTable" title="Table view">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><rect x="1" y="2" width="14" height="2.5" rx="1" fill="currentColor"/><rect x="1" y="6.5" width="14" height="2.5" rx="1" fill="currentColor" opacity=".6"/><rect x="1" y="11" width="14" height="2.5" rx="1" fill="currentColor" opacity=".35"/></svg>
+          Table
+        </button>
+      </div>
+    </div>
+
+    <!-- Cards -->
+    <div class="cards-grid" id="cardsGrid"></div>
+
+    <!-- Table -->
+    <div class="table-wrap" id="tableWrap" style="display:none;">
+      <table id="internshipTable">
+        <thead>
+          <tr>
+            <th class="sortable" data-col="organization">Organization <span class="sarrow">↕</span></th>
+            <th class="sortable" data-col="program">Program <span class="sarrow">↕</span></th>
+            <th class="sortable" data-col="sector">Sector <span class="sarrow">↕</span></th>
+            <th class="sortable" data-col="stipend_value">Stipend <span class="sarrow">↕</span></th>
+            <th>Duration</th>
+            <th>Deadline</th>
+            <th class="sortable" data-col="status">Status <span class="sarrow">↕</span></th>
+            <th class="sortable" data-col="difficulty">Level <span class="sarrow">↕</span></th>
+            <th>Location</th>
+            <th>Apply</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+
+    <!-- No results -->
+    <div class="no-results" id="noResults" style="display:none;">
+      <div class="nr-icon">🔍</div>
+      <div class="nr-title">No matches found</div>
+      <p>Try adjusting your filters or <button class="link-btn" id="resetAll">reset everything</button></p>
+    </div>
+
+  </main>
+</div>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal" id="modal">
+    <button class="modal-close" id="modalClose" aria-label="Close">
+      <svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M1 1L12 12M12 1L1 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+
+    <div class="modal-hero" id="modalHero">
+      <div class="modal-eyebrow" id="modalCategory"></div>
+      <h2 class="modal-title" id="modalTitle"></h2>
+      <div class="modal-org-row">
+        <span class="modal-org-name" id="modalOrg"></span>
+        <span id="modalBadges"></span>
+      </div>
+    </div>
+
+    <div class="modal-body">
+      <div class="mq-strip">
+        <div class="mq-item"><div class="mq-label">💰 Stipend</div><div class="mq-val" id="modalStipend"></div></div>
+        <div class="mq-item"><div class="mq-label">⏱ Duration</div><div class="mq-val" id="modalDuration"></div></div>
+        <div class="mq-item"><div class="mq-label">📅 Deadline</div><div class="mq-val" id="modalDeadline"></div></div>
+        <div class="mq-item"><div class="mq-label">📍 Location</div><div class="mq-val" id="modalLocation"></div></div>
+      </div>
+
+      <div class="m-section">
+        <div class="m-section-head">🎓 Eligibility</div>
+        <p id="modalEligibility"></p>
+      </div>
+
+      <div class="m-section">
+        <div class="m-section-head">🛠 Skills Needed</div>
+        <div class="skill-tags" id="modalSkillTags"></div>
+      </div>
+
+      <div class="m-section">
+        <div class="m-section-head">📝 How to Apply</div>
+        <ol class="apply-steps" id="modalSteps"></ol>
+      </div>
+
+      <div class="m-tip">
+        <div class="m-tip-head">💡 Pro Tip</div>
+        <p id="modalTip"></p>
+      </div>
+
+      <div class="m-notes">
+        <div class="m-notes-head">🔑 Key Notes</div>
+        <p id="modalNotes"></p>
+      </div>
+    </div>
+
+    <div class="modal-footer">
+      <button class="mf-nav" id="modalPrev">← Prev</button>
+      <a class="mf-apply" id="modalApplyLink" href="#" target="_blank" rel="noopener noreferrer">Apply Now →</a>
+      <button class="mf-nav" id="modalNext">Next →</button>
+    </div>
+  </div>
+</div>
+
+<!-- Mobile sidebar toggle -->
+<button class="mob-filter-btn" id="mobFilterBtn">
+  <svg width="16" height="16" viewBox="0 0 18 18" fill="none"><path d="M2 4h14M5 9h8M8 14h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+  Filters
+</button>
+<div class="mob-overlay" id="mobOverlay"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
